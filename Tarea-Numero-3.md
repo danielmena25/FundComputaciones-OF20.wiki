@@ -30,6 +30,29 @@ PROCEDIMIENTO
 2        0 (par). Dividimos entre dos:
 
 1	 1 (impar).
+Por lo tanto, 7910 = 10011112
+
+2. Pasar a binario 874
+
+Dividir 874 entre 2 cociente 437 residuo 0
+
+Dividir 437 entre 2 cociente 218 residuo 1
+
+Dividir 218 entre 2 cociente 109 residuo 0
+
+Dividir 109 entre 2 cociente 54 residuo 1
+
+Dividir 54 entre 2 cociente 27 residuo 0
+
+Dividir 27 entre 2 cociente 13 residuo 0
+
+Dividir 13 entre 2 cociente 6 residuo 1
+
+Dividir 6 entre 2 cociente 3 residuo 0
+
+Dividir 3 entre 2 cociente 1 residuo 1
+Por lo tanto, 874 = 1101001010
+
 
 
 
