@@ -18,11 +18,17 @@ PROCEDIMIENTO
 1. Pasar a binario 79 decimos
 
 79       1 (impar). Dividimos entre dos:
+
 39       1 (impar). Dividimos entre dos:
+
 19       1 (impar). Dividimos entre dos:
+
 9        1 (impar). Dividimos entre dos:
+
 4        0 (par). Dividimos entre dos:
+
 2        0 (par). Dividimos entre dos:
+
 1	 1 (impar).
 
 
