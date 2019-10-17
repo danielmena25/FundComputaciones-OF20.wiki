@@ -63,8 +63,23 @@ Llegados a este punto anotaremos el resultado de la potencia correspondiente al 
 ## EJEMPLOS:
 
 1. Pasar de binario a decimal 1010
+
 Así el numero 1010 es en realidad la suma de 1×8+1×2 = 10.
 Respuesta: 1×8 + 0x4 + 1×2 + 0x1 = 10
+
+2. Pasar de binario a decimal 11011001
+
+El proceso seria: 1×2^7 + 1×2^6 + 0x2^5 + 1×2^4 + 1×2^3 +0x2^2 + 0x2^1 + 1×2^0 = 128 + 64 + 0 + 16 + 8 + 0 + 0 + 1 = 217
+## OPERACIONES CON NUMEROS BINARIOS 
+El sistema binario está compuesto por dos dígitos o elementos 0 y 1. También se le conoce como sistema base 2, ya que utilizan potencias de dos para representar los números.
+## EJEMPLO:
+
+1101 → 1 × 2^3 + 1 × 2^2 + 0 × 2^1 + 1 × 2^0
+
+De forma decimal se expresaría:
+
+8 + 4 + 1 = 13 = 1101
+En el sistema binario 1101 representa el 13 en el sistema decimal.
 
 
 
