@@ -79,7 +79,22 @@ El sistema binario está compuesto por dos dígitos o elementos 0 y 1. También 
 De forma decimal se expresaría:
 
 8 + 4 + 1 = 13 = 1101
+
 En el sistema binario 1101 representa el 13 en el sistema decimal.
+## SUMA DE NÚMEROS BINARIOS
+Debemos seguir las siguientes reglas:
+
+0 + 0 = 0
+
+0 + 1 = 1
+
+1 + 0 = 1
+
+1 + 1 = 10
+
+## EJEMPLO:
+
+
 
 
 
