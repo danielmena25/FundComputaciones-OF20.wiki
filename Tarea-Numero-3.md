@@ -17,19 +17,20 @@ PROCEDIMIENTO
 
 1. Pasar a binario 79 decimos
 
-79       1 (impar). Dividimos entre dos:
+79        1 (impar). Dividimos entre dos:
 
-39       1 (impar). Dividimos entre dos:
+39        1 (impar). Dividimos entre dos:
 
-19       1 (impar). Dividimos entre dos:
+19        1 (impar). Dividimos entre dos:
+  
+9         1 (impar). Dividimos entre dos:
 
-9        1 (impar). Dividimos entre dos:
+4         0 (par). Dividimos entre dos:
 
-4        0 (par). Dividimos entre dos:
+2         0 (par). Dividimos entre dos:
+ 
+1	  1 (impar).
 
-2        0 (par). Dividimos entre dos:
-
-1	 1 (impar).
 Por lo tanto, 7910 = 10011112
 
 2. Pasar a binario 874
@@ -51,6 +52,7 @@ Dividir 13 entre 2 cociente 6 residuo 1
 Dividir 6 entre 2 cociente 3 residuo 0
 
 Dividir 3 entre 2 cociente 1 residuo 1
+
 Por lo tanto, 874 = 1101001010
 
 
