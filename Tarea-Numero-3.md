@@ -58,7 +58,8 @@ Por lo tanto, 874 = 1101001010
 Se basa en ir reemplazando cada dígito del número binario por el equivalente número decimal según la posición de dicho dígito en el número.
 Primer paso: Lo primero que haremos será escribir las potencias de DOS (2) de derecha a izquierda debajo de nuestro número binario, dándole a la primera potencia 20 el valor UNO (1).
 ![CONVERSION DE BINARIO A DECIMAL](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/descarga%20(1).png)
-
+Llegados a este punto anotaremos el resultado de la potencia correspondiente al dígito binario multiplicando este por su valor (0 o 1), es decir, si por ejemplo «El tercer dígito del número binario empezando por la derecha es UNO (1), multiplicaremos UNO (1) por la potencia de 22 y lo anotaremos».
+![CONVERSION DE BINARIO A DECIMAL](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/descarga%20(2).png)
 
 
 
