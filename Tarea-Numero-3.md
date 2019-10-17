@@ -1,3 +1,8 @@
 # Tarea Numero 3
 ![Tarea Numero 3](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/UTPL-INSTITUCIONAL-color.jpg)
+## SISTEMAS DE NUMERACION
+## CONVERSION DE DECIMAL A BINARIO 
+Para hacer la conversión de decimal a binario, hay que ir dividiendo el número decimal entre dos y anotar en una columna a la derecha el resto (un 0 si el resultado de la división es par y un 1 si es impar).
+La lista de ceros y unos leídos de abajo a arriba es el resultado.
+
 
