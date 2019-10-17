@@ -109,6 +109,17 @@ Debemos seguir las siguientes reglas:
 
 • Séptima columna, 1(rojo) + 0 = 1 y 1 + 1 = 10, colocamos el 10 finalmente.
 ## RESTA DE NÚMEROS BINARIOS
+La resta tiene las siguientes reglas:
+
+0 – 0 = 0
+
+1 – 0 = 1
+
+1 – 1 = 0
+
+0 – 1 = 1    se lleva 1
+## EJEMPLO:
+![Resta](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/Resta-binaria.jpg)
 
 
 
