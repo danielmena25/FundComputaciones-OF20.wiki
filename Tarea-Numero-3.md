@@ -11,6 +11,7 @@ PROCEDIMIENTO
 2. Apuntar el resultado y el resto de cada operación
 
 3. Apuntar a lista de ceros y unos de abajo a arriba
+![Decimal a binario](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/descarga.png)
 
 
 
