@@ -60,6 +60,11 @@ Primer paso: Lo primero que haremos será escribir las potencias de DOS (2) de d
 ![CONVERSION DE BINARIO A DECIMAL](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/descarga%20(1).png)
 Llegados a este punto anotaremos el resultado de la potencia correspondiente al dígito binario multiplicando este por su valor (0 o 1), es decir, si por ejemplo «El tercer dígito del número binario empezando por la derecha es UNO (1), multiplicaremos UNO (1) por la potencia de 22 y lo anotaremos».
 ![CONVERSION DE BINARIO A DECIMAL](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/descarga%20(2).png)
+## EJEMPLOS:
+
+1. Pasar de binario a decimal 1010
+Así el numero 1010 es en realidad la suma de 1×8+1×2 = 10.
+Respuesta: 1×8 + 0x4 + 1×2 + 0x1 = 10
 
 
 
