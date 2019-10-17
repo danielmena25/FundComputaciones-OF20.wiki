@@ -121,6 +121,32 @@ La resta tiene las siguientes reglas:
 ## EJEMPLO:
 ![Resta](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/Resta-binaria.jpg)
 
+• Comenzamos de derecha a izquierda, restamos 1 – 0 = 1 colocamos 1.
+
+• Siguiente columna 1 – 1 = 0 clocamos 0.
+
+• Tercera columna 0 – 1 = 1 pero llevemos 1 (rojo) a la siguiente columna, colocamos 1.
+
+• Cuarta columna 1 (rojo) – 0 = 1, pero llevamos 1 (rojo) a la siguiente columna, 1 – 1 = 0 colocamos 0.
+
+• Quinta columna 1 (rojo) – 0 = 1 llevamos 1 (rojo) para la siguiente columna, 1 – 1 = 0 colocamos 0.
+
+• Sexta columna 1 (rojo) – 1 = 0 y 0 – 0 = 0, colocamos 0.
+
+• Séptima columna 1 – 0 = 1 colocamos 1.
+
+• Octava columna 0 – 0 = 0 colocamos 0.
+
+• Novena columna 0 – 0 = 0 colocamos 0 finalmente.
+## MULTIPLICACIÓN DE NÚMEROS BINARIOS
+La multiplicación de binarios se obtiene de la misma forma que la multiplicación decimal.
+## EJEMPLO:
+![Multiplicacion](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/multiplicacion-numeros-binarios.png)
+## DIVISIÓN DE NÚMEROS BINARIOS
+La división de números binarios tiene el mismo procedimiento del sistema decimal que conocemos.
+## EJEMPLO:
+![Division](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/maxresdefault.jpg)
+
 
 
 
