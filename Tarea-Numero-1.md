@@ -2,6 +2,7 @@
 ![Tarea Numero 1](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/UTPL-INSTITUCIONAL-color.jpg)
 # ALGORITMOS QUE RESUELVAN ACTIVIDADES DE LA VIDA COTIDIANA
 1. Algoritmo para lavarse las manos
+
 INICIO
 Abrir el grifo de agua.
 Mojarse las manos.
@@ -12,6 +13,8 @@ Secarse las manos con papel.
 Exponer las manos a corriente de aire caliente.
 FIN
 2. Algoritmo para cambiar la llanta de un auto.
+
+
 INICIO.
 Levantar el auto con la gata.
 Soltar y sacar los pernos de la llanta.
@@ -21,6 +24,7 @@ Colocar y apretar los pernos.
 Bajar la gata.
 FIN
 3. Algoritmo para vestirte por la mañana
+
 INICIO
 Te despiertas.
 Te lavas la cara.
@@ -40,12 +44,14 @@ Porc2= Val2*33.33/100
 IMPRIMIR porc1, porc2
 FIN
 2. Algoritmo que lea el número de pulsaciones que una persona debe tener por cada 10 segundos de ejercicio
+
 INICIO
 Leer edad
 Num_pulsaciones= (220 – edad) /10
 IMPRIMIR num_pulsaciones
 FIN
 3. Algoritmo para sumar variables
+
 INICIO
 Escribir (“Introduzca el primer número (entero)”)
 Leer (a)
