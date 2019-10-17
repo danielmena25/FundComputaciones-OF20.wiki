@@ -93,6 +93,8 @@ Debemos seguir las siguientes reglas:
 1 + 1 = 10
 
 ## EJEMPLO:
+![Suma](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/bin_000011_3.gif)
+
 
 
 
