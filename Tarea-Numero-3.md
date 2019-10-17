@@ -54,6 +54,11 @@ Dividir 6 entre 2 cociente 3 residuo 0
 Dividir 3 entre 2 cociente 1 residuo 1
 
 Por lo tanto, 874 = 1101001010
+## CONVERSION DE BINARIO A DECIMAL
+Se basa en ir reemplazando cada dígito del número binario por el equivalente número decimal según la posición de dicho dígito en el número.
+Primer paso: Lo primero que haremos será escribir las potencias de DOS (2) de derecha a izquierda debajo de nuestro número binario, dándole a la primera potencia 20 el valor UNO (1).
+
+
 
 
 
