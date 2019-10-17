@@ -95,6 +95,21 @@ Debemos seguir las siguientes reglas:
 ## EJEMPLO:
 ![Suma](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/bin_000011_3.gif)
 
+• Empezamos de derecha a izquierda, sumamos 1 + 1 = 10 colocamos el 0 y llevamos 1 (rojo).
+
+• En la siguiente columna sumamos el 1(rojo) + 0 = 1 y 1 + 1 = 10, colocamos el cero y llevamos 1 (rojo)
+
+• Tercera columna 1(rojo) + 1 = 10 y 10 + 0 = 10, colocamos el 0 y llevamos 1(rojo).
+
+• Cuarta columna 1(rojo) + 1 = 10 y 10 + 1 = 11, colocamos 1 y llevamos 1(rojo).
+
+• Quinta columna 1(rojo) + 1 = 10 y 10 + 0 = 10, colocamos 0 y llevamos 1(rojo).
+
+• Sexta columna, 1 (rojo) + 0 = 1 y 1 + 1 = 10, colocamos 0 y llevamos 1(rojo).
+
+• Séptima columna, 1(rojo) + 0 = 1 y 1 + 1 = 10, colocamos el 10 finalmente.
+## RESTA DE NÚMEROS BINARIOS
+
 
 
 
