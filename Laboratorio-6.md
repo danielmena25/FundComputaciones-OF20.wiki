@@ -107,7 +107,7 @@ Inicio
 
 >>n
 
-mcc<-4*175*n
+mcc<-4x175xn
 
 <<"Ciudad con numero de =" ,+n,"millones de habitaciones""contamina=" ,+mcc,"metros cubicos de H20"
 
