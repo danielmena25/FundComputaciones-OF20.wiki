@@ -1,5 +1,5 @@
 # Libro de Mancilla pasar a miniespecificaciones
-# 3.7 Diseñar un algoritmopara calcular el área de un triángulo
+# 3.7 Diseñar un algoritmo para calcular el área de un triángulo
 * Declaracion de variables 
 
 base i[1-n], alt i[1-n], area d[1-n]
