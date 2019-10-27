@@ -12,9 +12,15 @@ base<-0, alt<-0,area<-0
 Inicio 
 
 <<"Ingrese la base del triangulo"
+
 >>base
+
 <<"Ingrese la altura del triangulo"
+
 >>alt
+
 area<-(base * alt)/2
+
 <<"El area del triangulo es igual a:" +area
+
 Fin
