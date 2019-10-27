@@ -92,5 +92,26 @@ c<-n*(n-1)/2
 <<"Una cantidad de servidores n=" +n"Numero total de conexiones=" +c
 
 Fin
+# 3.11 Diseñar un algoritmo para calcular el  numero de metros cubicos contaminados por una pila
+* Declaracion de variables
+
+n i[1-n],mcc i[1-n]
+* Inicializacion de variables
+
+n<-0,mcc<-0
+* Entrada de datos
+
+Inicio
+
+<<"Ingrese el numero de millones de personas"
+
+>>n
+
+mcc<-4*175*n
+
+<<"Ciudad con numero de =" ,+n,"millones de habitaciones""contamina=" ,+mcc,"metros cubicos de H20"
+
+Fin
+
 
 
