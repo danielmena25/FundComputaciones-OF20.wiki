@@ -112,6 +112,32 @@ mcc<-4x175xn
 <<"Ciudad con numero de =" ,+n,"millones de habitaciones""contamina=" ,+mcc,"metros cubicos de H20"
 
 Fin
+# 3.12 Diseñar un algoritmo para calcular la resistencia total de un circuito en paralelo
+* Declaracion de variables 
+
+R1 d[1-n],R2 d[1-n],Rt d[1-n]
+* Inicializacion de variables
+
+R1<-0,R2<-0,Rt<-0
+* Entrada de datos
+
+Inicio
+
+<<"Ingrese la resistencia 1"
+
+>>R1
+
+<<"Ingrese la resistencia 2"
+
+>>R2
+
+Rt<-1/((1/R1) + (1/R2))
+
+<<Circuito con 2 resistencias=" ,+R1, "," ,+R2, "Paralelo, resistencia total es=" +Rt
+
+Fin
+
+
 
 
 
