@@ -25,3 +25,20 @@ area<-(base * alt)/2
 <<"El area del triangulo es igual a:" +area
 
 Fin
+# 3.8 Diseñar un algoritmo para calcular la longitud de una circunferencia de radio r
+* Declaracion de variables 
+
+rad d[1-n], pi d[1-n], lon d[1-n]
+* Inicializacion de variables 
+
+rad<-0,pi<-3.14,lon<-0
+
+* Entrada de datos 
+
+Inicio
+<<"Ingrese el radio de la circunferencia"
+>>rad
+lon<-2 x pi x rad 
+<<"La longitud de la circunferencia es:" +lon
+Fin
+
