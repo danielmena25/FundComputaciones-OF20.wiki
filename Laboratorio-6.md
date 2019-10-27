@@ -5,6 +5,7 @@
 base i[1-n], alt i[1-n], area d[1-n]
 
 * Inicializacion de variables 
+
 base<-0, alt<-0,area<-0
 
 * Entrada de datos
