@@ -72,4 +72,25 @@ vol<-(pi x r x r x h)/3
 >>"El volumen del cono es igual a:" +vol
 
 Fin
+# 3.10  Diseñar un algoritmo para calcular el numero total de conexiones entre los servidores de una red
+* Declaracion de variables 
+
+num i[1-n], ci i[1-n]
+* Inicializacion de variables 
+
+num<-0,c<-0
+* Entrada de datos
+
+Inicio
+
+<<"Ingrese el numero de servidores"
+
+>>num
+
+c<-n*(n-1)/2
+
+<<"Una cantidad de servidores n=" +n"Numero total de conexiones=" +c
+
+Fin
+
 
