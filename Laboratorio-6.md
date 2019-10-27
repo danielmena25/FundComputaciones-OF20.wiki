@@ -136,6 +136,34 @@ Rt<-1/((1/R1) + (1/R2))
 <<Circuito con 2 resistencias=" ,+R1, "," ,+R2, "Paralelo, resistencia total es=" +Rt
 
 Fin
+# 3.13 Diseñar un algoritmo para calcular el area del trapecio circular
+* Declaracion de variables
+
+rma i[1-n],rme i[1-n],g i[1-n],pi i[1-n],area i[1-n]
+* Inicializacion de variables
+
+rma<-0,rme<-0,g<-0,pi<-3.14,area<-0
+* Entrada de datos
+
+Inicio
+
+<<"Ingrese el radio mayor"
+
+>>rma
+
+<<"Ingrese el radio menor"
+
+>>rme
+
+<<"Ingrese la amplitud en grado"
+
+>>g
+
+area<-pi * (rma * rma * rme * rme)*g)/360
+
+<<"Trapecio de radio mayor y menor iguales a=" ,+rma,"," ;+rme"el trapecio contiene amplitud en grados="),+g, "Area del trapecio circular es =" +area 
+
+Fin
 
 
 
