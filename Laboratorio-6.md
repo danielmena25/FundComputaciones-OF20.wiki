@@ -36,9 +36,14 @@ rad<-0,pi<-3.14,lon<-0
 * Entrada de datos 
 
 Inicio
+
 <<"Ingrese el radio de la circunferencia"
+
 >>rad
+
 lon<-2 x pi x rad 
+
 <<"La longitud de la circunferencia es:" +lon
+
 Fin
 
