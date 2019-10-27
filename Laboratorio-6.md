@@ -46,4 +46,30 @@ lon<-2 x pi x rad
 <<"La longitud de la circunferencia es:" +lon
 
 Fin
+# 3.9 Diseñar un algoritmo para calcular el volumen de un cono
+* Declaracion de variables
+
+gen d[1-n], rad d[1-n], pi d[1-n], h d[1-n], vol d[1-n]
+* Inicializacion de variables
+
+gen<-0,rad<-0,pi<-3.14,h<-0,vol<-0
+* Entrada de datos
+
+Inicio
+
+<<"Ingrese generatriz"
+
+>>gen
+
+<<"Ingrese radio"
+
+>>rad
+
+h<- √g * g -r * r
+
+vol<-(pi x r x r x h)/3
+
+>>"El volumen del cono es igual a:" +vol
+
+Fin
 
