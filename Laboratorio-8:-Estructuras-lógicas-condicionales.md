@@ -800,6 +800,240 @@ Fin
 # 9. Escriba una sentencia Si-Sino que clasifque un entero en una de las siguientes
 
 # categorías y escriba un mensaje adecuado:
+x<00= x = 100 x>100
+
+Inicio
+
+//Declaracion de variables
+
+(num1, i[0-n])
+
+//Inicializacion de variables
+
+num1 <- 0
+
+//Entrada de datos
+
+<<"Ingrese un número entero"
+
+>> num1
+
+Si (num1<0) entonces
+
+<<"El número es menor que cero"
+
+Sino
+
+SI (num1>=0 && num1<=100)
+
+<<“El número es menor o igual que 100 y mayor o igual que 0”
+
+Sino
+
+Si (num1>100)
+
+<<“El número es mayor que 100”
+
+Fin_si
+
+Fin
+# 10. Escriba un algoritmo que clasifique un entero leído del teclado de acuerdo a los siguientes puntos:
+
+a) Si es 30 o mayor, o negativo, visualice un mensaje en ese sentido;
+
+b) si es un numero primo, potencia de 2 o un numero compuesto, visualice el mensaje correspondiente;
+
+c) si es 0 o 1, muestre “cero” o “unidad”, según corresponda.
+
+Entrada: 12
+
+Salida: El número corresponde a la categoría B.
+Inicio
+
+//Declaracion de variables
+
+n,i[0-n]
+
+//Inicializacion de variables
+
+n<-0
+
+//Entrada de datos
+
+<<"Ingrese el numero a verificar"
+
+>> n
+
+//Proceso
+
+Si n>=30 entonces Si n<0 entonces
+
+<<"El numero es mayor o igual a 30 o negativo"
+
+Si n/n=1 entonces
+
+Si n/1=n entonces
+
+<<"El numero es primo potencia de dos o compuesto"
+
+Si n==0 entonces
+
+n<-0
+
+<<n
+
+Si n==1 entonces
+
+n<-1
+
+<<n
+
+Fin
+
+Fin_Si
+# 11. El costo de inscripción en un concurso de Algoritmia es de 100 000 pesos por
+inscripción de la universidad más 5 000 pesos por cada alumno participante.
+Si la universidad se inscribe con al menos 250 participantes, no se cobran los
+100 000 pesos de inscripcón del colegio. Haga un algoritmo que reciba como
+entrada el número de estudiantes que un colegio va a inscribir en un evento de
+olimpiadas y que calcule el monto del pago por la inscripción.
+
+Entrada: 50
+
+Salida: 350000
+
+Entrada: 252
+
+Salida: 1260000
+
+Inicio
+
+//Declaracion de variables
+
+n,i[0-n]
+
+monto,d[0-n]
+
+//Inicializacion de variables
+
+n<-0
+
+monto<-0
+
+//Entrada de datos
+
+<<"Ingrese el numero de estudiante que se van a inscribir"
+
+>> n
+
+//Proceso
+
+si n>=250 entonces
+
+monto<-n*5000
+
+<<"El monto a pagara va ser: " +monto+
+
+Si (n*5000)+100000 entonces
+
+monto<-(n*5000)+100000
+
+<<"El monto a pagar va ser: "+monto+
+
+Fin_Si
+
+Fin
+# 12. Haga un programa que reciba como entrada tres números y diga si hay alguno que sea múltiplo de los otros dos; en caso afirmativo debe decir cuál es.
+
+Entrada: 5, 3, 2
+
+Salida: No
+
+Entrada: 5, 20, 4
+
+Salida: Si, 20
+
+Inicio
+
+num1, num2, num3, num4,i[0-n]
+
+num5,
+
+num1 <- 0
+
+num2 <- 0
+
+num3 <- 0
+
+num4 <- 0
+
+num5 <- 0
+
+<< “Ingrese el primer número”
+
+>> num1
+
+<< “Ingrese el segundo número”
+
+>> num2
+
+<< “Ingrese el tercer número”
+
+>> num3
+
+Si ((num1>num2 && num1>num3) o (num2>num1 && num2>num3) o (num3>num1 && num3>num2)) entonces
+
+Si (num1>num2 && num1>num3) entonces
+
+num4 <- num1 mod num2
+
+num5 <- num1 mod num3
+
+Si (num4==0 && num5==0) entonces
+
+<< “Si,”, +num1
+
+Fin_si
+
+Fin_si
+
+Si (num2>num1 && num2>num3) entonces
+
+num4 <- num2 mod num1
+
+num5 <- num2 mod num3
+
+Si (num4==0 && num5==0) entonces
+
+<< “Si,”, +num2
+
+Fin_si
+
+Fin_si
+
+Si (num3>num1 && num3>num2) entonces
+
+num4 <- num3 mod num1
+
+num5 <- num3 mod num2
+
+Si (num4==0 && num5==0) entonces
+
+<< “Si,”, +num3
+
+Fin_si
+
+Fin_si
+
+Sino
+
+<< “No”
+
+Fin_si
+# PRUEBAS DE ESCRITORIO
+
+//las imágenes están en el repositorio
+
 
 
 
