@@ -1,3 +1,32 @@
 # 3.10 Ejercicios propuestos 
 # 3.10.1 Condicionales
 Realizado por Carlos Daniel Escudero Mena
+# 1. Escriba instrucciones Si-Sino apropiadas para cada una de las siguientes condiciones:
+* Si un angulo es igual a 90 grados, imprima el mensaje “Elangulo es un angulo recto”; de lo contrario imprima el mensaje “El ´angulo no es un angulo recto”.
+Inicio
+
+//Declaracion de variables
+
+angulo,i[o-n]
+
+//Inicializacion de variables
+
+angul<- 0
+
+//Entrada de datos
+
+<<"Ingrese el valor del angulo"
+
+>> angulo
+
+Si angulo==90 entonces
+
+<<"EL angulo es un angulo recto
+
+Sino
+
+<<"El angulo no es un angulo recto
+
+Fin_Si
+
+FIn
