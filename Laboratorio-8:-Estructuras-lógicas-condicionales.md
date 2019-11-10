@@ -379,7 +379,9 @@ Si 20<distancia<35 entonces
 Fin_Si
 
 Fin
-# 2. Haga un algoritmo que dada una fecha entre 01/01/1990 al 31/12/2010, de-termine si es correcta o incorrecta. Tenga en cuenta los a˜nos bisiestos.
-Entrada: El día, mes y año de una fecha.
-Salida: Deber´a decir si la fecha ingresada es valida o no.
+# 2. Haga un algoritmo que dada una fecha entre 01/01/1990 al 31/12/2010, de-termine si es correcta o incorrecta. Tenga en cuenta los años bisiestos.
+
+# Entrada: El día, mes y año de una fecha.
+
+# Salida: Deber´a decir si la fecha ingresada es valida o no.
 
