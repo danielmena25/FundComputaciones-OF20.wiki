@@ -34,3 +34,32 @@ FIn
 * Si la temperatura esta por encima de 100 grados, despliegue el mensaje
 “arriba del punto de ebullicion del agua”; de lo contrario despliegue el
 mensaje “abajo del punto de ebullicion del agua”.
+Inicio
+
+//Declaracion de variables
+
+temp,d[0-n]
+
+//Inicializacion de variables
+
+temp<-0
+
+//Entrada de datos
+
+<<"Ingrese el valor de la temperatura"
+
+>> temp
+
+//Proceso
+
+si temp>100 entonces
+
+<<"Arriba del pounto de ebullicion"
+
+Sino
+
+<<"Abajo del punto de ebullicion"
+
+Fin_SI
+
+Fin
