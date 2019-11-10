@@ -30,3 +30,7 @@ Sino
 Fin_Si
 
 FIn
+
+* Si la temperatura esta por encima de 100 grados, despliegue el mensaje
+“arriba del punto de ebullicion del agua”; de lo contrario despliegue el
+mensaje “abajo del punto de ebullicion del agua”.
