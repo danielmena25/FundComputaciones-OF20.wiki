@@ -1033,6 +1033,11 @@ Fin_si
 # PRUEBAS DE ESCRITORIO
 
 //las imágenes están en el repositorio
+![Imagen 1](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/1.PNG)
+![Imagen 2](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/2.PNG)
+![Imagen 3](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/3.PNG)
+![Imagen 4](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/4.PNG)
+
 
 
 
