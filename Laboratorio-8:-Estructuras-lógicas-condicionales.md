@@ -383,5 +383,423 @@ Fin
 
 # Entrada: El día, mes y año de una fecha.
 
-# Salida: Deber´a decir si la fecha ingresada es valida o no.
+# Salida: Deberia decir si la fecha ingresada es valida o no.
+Inicio
+
+//Declaracin de variables
+
+dia,mes,año,i[0-n]
+
+//Inicializacion de variables
+
+dia<-0
+
+mes<-0
+
+año<-0
+
+//Entrada de datos
+
+<<"Ingrese el dia2"
+
+>> dia
+
+<<"Ingrese el mes"
+
+>> mes
+
+<<"Ingrese el año"
+
+>> año
+
+//Proceso
+
+Si mes==1 o mes=3 o mes=5 o mes=7 o mes= 9 o mes=11 entonces
+
+dia<-[1-31]
+
+Sino
+
+si mes=4 o mes=6 o mes=8 o mes= 10 o mes=12 entonces
+
+dia<-[1-30]
+
+Sino
+
+Si mes=12 entonces
+
+dia<-[1-28]
+
+Fin_Si
+
+Si año<1990&año>2010 entonces
+
+<<"Ingrese un año dentro del rango"
+
+Si ((año=1992 o año=1994 o año=1996 o año=2000 o año=2004 o año=2008)&mes2) entonces
+
+mes<-[1-12]
+
+fin_Si
+
+Si (((mes=1 o mes=2 o mes=3 o mes=5 o mes=7 o mes=9 o mes=11 dia<-[1-31]) o (mes=4 o mes=6 o mes=8 o mes=10 o mes=12 & dia<-[1-31]) o (mes=2 & dia<-[1-28] entonces
+
+<<"Es una fecha valida
+
+<<"Es una fecha invalida"
+# 3. Haga un algoritmo que dado dos numeros determine si uno es divisor del otro.
+
+# Entrada: Dos numeros enteros.
+
+# Salida: Si el numero menor es o no divisor del otro.
+Inicio
+
+//Declaracion de variables
+
+n1,n2,n3,i[1-n]
+
+//Declaracion de variables
+
+n1<-0
+
+n2<-0
+
+n3<-0
+
+//Entrada de texto
+
+<<"Ingrese el valor del primer numero"
+
+>> n1
+
+<<"Ingrese el valor del segundo numero"
+
+>> n2
+
+<<"Ingrese el valor del tercer numero"
+
+>> n3
+
+//Proceso
+
+Si(n1<n2) entonces
+
+n3<-n2modn1
+
+"El numero" +n1+ "es menor que +n2+"
+
+Sino
+
+Sin1>n2 entonces
+
+n3<-nimodn2
+
+<<"El numero" +n2+ "es menor que" +n1+
+
+Fin_Si
+
+Si n3==0 entonces
+
+<<"El numero menor es divisor del otro"
+
+Sino
+
+<<"El numero menor no es divisor del otro"
+
+Fin_Si
+# 4. Escriba un algoritmo para calcular el valor de la presión en libras por pulgada
+
+# Cuadrada (psi) de una onda descrita como sigue:
+Para tiempo, t, igual a o menor que 35 segundos, la presion es 0.46t psi, y para tiempo mayor que 35 segundos la presion es 0.19t +9.45 psi. El programa deber´a pedir el tiempo como entrada y debera desplegar la presi´on como salida.
+Entrada: El tiempo
+
+Salida: Presion en psi.
+
+Inicio
+
+//Declaracion de variables
+
+t,i[0-n]
+
+psi,d[0-n]
+
+//Inicializacion de variables
+
+t<-0
+
+psi<-0
+
+//Entrada de datos
+
+<<"Ingrese el valor de tiempo: "
+
+>> t
+
+//Proceso
+
+Si t<=35 entonces
+
+psi<-0.46t
+
+Sino
+
+Si t>35 entonces
+
+psi<- 0.19*t+9.45
+
+Fin_Si
+
+<<"la presion es" +psi+ "psi"
+# 5. Construya un algoritmo que reciba como datos de entrada tres números enteros,
+
+# y regrese como dato de salida un mensaje que diga si esos tres números
+
+# enteros pueden ser las medidas de los lados de un triangulo rectángulo.
+
+# Entrada: Tres números enteros.
+Ej: 4, 4, 4.
+
+Salida: No pueden ser los lados de un triangulos rectangulo.
+
+Inicio
+
+//Declaracion de variables
+
+n1,n2,n2,n3,i[0-n]
+
+n4,d[0-n]
+
+//Inicializacion de variables
+
+n1<-0
+
+n2<-0
+
+n3<-0
+
+n4-0
+
+//Entrada de datos
+
+<<"Ingrese el valor del primer numero"
+
+>> n1
+
+<<"Ingrese el valor del segundo numero"
+
+>> n2
+
+<<"Ingrese el valor del tercer numero"
+
+>> n3
+
+//Proceso
+
+Si(((n3>n1&n3>n2)&(n3=n4)) o ((n2>n1&n2>n3)&(n2=n4)) o ((n1>n2&n1>n3)&(n1=n4))) entonces
+
+Si (n3>n1&n3>n2) entonces
+
+n4<-((n1n1)+(n2n2)^(1/2)
+
+Fin_Si
+
+Si(n3==n4) entonces
+
+<<"Todos los numeros pueden ser lados de un triangulo rectangulo"
+
+Fin-Si
+
+Fin_Si
+
+Si (n2>n1&>n3) entonces
+
+n4<-((n1n1)+(n3n3)^(1/2)
+
+Fin_Si
+
+Si(n2==n4) entonces
+
+<<"Todos los numeros pueden ser lados de un triangulo rectangulo"
+
+Si (n1>n2&>n3) entonces
+
+n4<-((n2n2)+(n3n3)^(1/2)
+
+Fin_Si
+
+Si(n1==n4) entonces
+
+<<"Todos los numeros pueden ser lados de un triangulo rectangulo"
+
+Fin_Si
+
+Fin_Si
+
+<<"No pueden ser lados de un triangulo rectangulo"
+
+Fin_Si
+
+Fin_Si
+
+Fin
+# 6. Escriba un algoritmo que le pida al usuario que introduzca dos números. Si el
+
+# primer numero introducido es mayor que el segundo, el programa deberá imprimir
+
+# el mensaje “El primer numero es mayor”; de lo contrario deberá imprimir
+
+# el mensaje “El primer numero es menor”. Pruebe su algoritmo introduciendo
+
+# los números 5 y 8 y luego usando los números 11 y 2. ¿Que piensa que desplegara
+
+# su algoritmo si los dos números introducidos son iguales? Pruebe este
+
+# caso.
+Inicio
+
+//Declaracion de variables
+
+n1,n2,i[0-n]
+
+//Inicializacion de variables
+
+n1<-0
+
+n2<-0
+
+//Entrada de datos
+
+<<"Ingrese el prmer numero"
+
+>> n1
+
+<<"Ingrese el segundo numero"
+
+>> n2
+
+//Proceso
+
+Si n1>n2 entonces
+
+<<"El primer numero es mayor"
+
+Sino
+
+<<"El primer numero es menor"
+
+Fin_Si
+
+Fin
+# 7. La tolerancia de componentes críticos en un sistema se determina por la aplicacion
+
+# de acuerdo con la siguiente tabla:
+Estado de la especi?cacion Tolerancia Exploracion espacial Menor que 0.1 % Grado militar Mayor que o igual a 0.1 % y menor que 1 % Grado comercial Mayor que o igual a 1 % y menor que 10 % **Grado de juguete Mayor que o igual a 10 % **
+
+Usando esta informacion escriba un algoritmo que acepte la lectura de tolerancia de un componente y determine la especi?cacion que debera asignarse al componente.
+
+Entrada: 0.02
+
+Salida: Exploracion espacial
+Inico
+
+//Declaracion de variables
+
+tolerancia,d[o-n]
+
+//Inicializacion de variables
+
+tolerancia<-0
+
+//Entrada de datos
+
+<<"Ingrese e valor de tolerancia"
+
+>> tolerancia
+
+//Proceso
+
+Si tolerancia <0.1 entonces
+
+<<"Exploracion espacial2
+
+Si tolerancia =>0.1 & <1 entonces
+
+>> grado militar
+
+Si tolerancia =>1 & <10 entonces
+
+<<"Grado comercial"
+
+Sino
+
+<<"Grado de juguete"
+
+Fin_Si
+
+Fin
+# 8.  Escriba un programa que lea tres enteros y emita un mensaje que indique si
+
+# estan o no en orden numérico.
+Entrada: 3
+
+Entrada: 2
+
+Entrada: 5
+
+Salida: Los numeros no están orden.
+
+Entrada: 3
+
+Entrada: 4
+
+Entrada: 5
+
+Salida: Los números si están orden.
+
+Inicio
+
+//Declaracion de vaiables
+
+n1,n2,n3.i[0-n]
+
+//Inicializacion de variables
+
+n1<-0
+
+n2<-0
+
+n3<-0
+
+//Entrada de datos
+
+<<"Ingrese el primer numero"
+
+>> n1
+
+<<"Ingrese el segundo numero"
+
+>> n2
+
+<<"Ingrese el tercer numero"
+
+>> n3
+
+//Proceso
+
+Si n1<n2<n3 entonces
+
+<<"Los numeros siestan en orden"
+
+Sino
+
+<<" los numeros no estan en orden"
+
+Fin_Si
+
+Fin
+# 9. Escriba una sentencia Si-Sino que clasifque un entero en una de las siguientes
+
+# categorías y escriba un mensaje adecuado:
+
+
 
