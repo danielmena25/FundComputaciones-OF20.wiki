@@ -155,3 +155,231 @@ Sino
 <<"La persona es menor de edad"
 * Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario,
 “Es un hombre”.
+Inicio
+//Declaracion de variables
+
+ing,X[A-Z]
+
+//Inicualizacion de variable
+
+ing<-0
+
+//Ingreso de datos
+
+<<"Ingrese la letra"
+
+>> ing
+
+Si ing==F entonces
+
+<<"Es una mujer"
+
+Sino
+
+>> "Es hombre"
+
+Fin_Si
+
+Fin
+* Si la diferencia entre voltios1 y voltios2 es menor que 0.001, la variable
+aprox en 0, de lo contrario calcule aprox como la cantidad (voltios1-voltios2)/2.0.
+Inicio
+
+//Declaracion de variable
+
+Volt1,volt2,aprox,d[0-n]
+
+//Inicializacion de variable
+
+Volt1<-0
+
+volt2<-0
+
+aprox<-0
+
+//Ingreso de datos
+
+<<"Ingrese el valor de voltio1"
+
+>> vol1
+
+<<"Ingrese el valor del voltio2"
+
+>> vol2
+
+//Proceso
+
+Si (vol1-vol2)>0.001 entonces
+
+aprox<-0
+
+Sino
+
+(voltios1-voltios2)/2.0
+
+Fin_Si
+
+Fin
+*  Si la frecuencia es superior a 60, despliegue el mensaje “La frecuencia es
+demasiado alta”.
+Inicio
+
+//Declaracion de variable
+
+fre,d[0-n]
+
+//Inicializacion de variable
+
+fre<-0
+
+//Entrada de datos
+
+<<"Ingrese el valor de la frecuencia"
+
+>> fre
+
+Si fre>60 entonces
+
+<<"La frecuencia es demaciada altas"
+
+Sino
+
+<<"La frecuencia es baja"
+
+Fin_Si
+
+Fin
+* Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como
+(temp1 - temp2)*0.01.
+Inicio
+
+//Declaracion de variables
+
+temp1,temp2,d[0-n]
+
+//Inicializacion de variable
+
+temp1<-0
+
+temp2<-0
+
+//Entrada de datos
+
+<<"Ingrese el valor de la temperatura 1"
+
+>> temp1
+
+<<"Ingrese el valor de la temperatura 2"
+
+>> temp2
+
+//Proceso
+
+Si (temp1-temp2)>2.4 entonces
+
+error<-(temp1-temp2)*0.01
+* Si la diferencia entre teorico y experimental excede en 5, calcule error
+como (teorico - experimental)*100/teorico.
+Inicio
+
+//Declaración de variables
+
+teorico,experimental,d[0-n]
+
+//Inicialización de variables
+
+teorico<-0
+
+experimental<-0
+
+//Entrada de datos
+
+<<"Ingrese el valor de teorico"
+
+>> teorico
+
+<<"Ingrese el valor de experimental"
+
+>> experimental
+
+//Proceso
+
+Si (teorico-experomental)>5 entonces
+
+error<- (teorico-experimental)*100/teorico
+
+Fin_Si
+
+Fin
+* Si x es mayor que y y z es menor que 20, lea un valor para p.
+Inicio
+
+//Declaracion de variables
+
+x,y,z,p,i[0-n]
+
+//Declaracion de inicializacion
+
+x<-0
+
+y<-0
+
+z<-0
+
+p<-0
+
+//Entrada de datos
+
+<<"Ingrese el valor de x: "
+
+>> x
+
+<<"Ingrese el valor de y: "
+
+>> y
+
+<<"Ingrese el valor de z: "
+
+>> z
+
+//Proceso
+
+Si (x>y)&z<20 entonces
+
+<<"Ingrese un valor para P"
+
+>> P
+* Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.
+Inicializacion
+
+//Declaracion de variables
+
+distancia,tiempo,d[0-n]
+
+//Inicializacion de variables
+
+distancia<-0
+
+tiempo<-0
+
+//Entrada de datos
+
+<<"Ingrese el valor de distancia"
+
+>> distancia
+
+//Proceso
+
+Si 20<distancia<35 entonces
+
+>> "Ingrese el valor de tiempo"
+
+<<tiempo
+
+Fin_Si
+
+Fin
+# 2. Haga un algoritmo que dada una fecha entre 01/01/1990 al 31/12/2010, de-termine si es correcta o incorrecta. Tenga en cuenta los a˜nos bisiestos.
+Entrada: El día, mes y año de una fecha.
+Salida: Deber´a decir si la fecha ingresada es valida o no.
+
