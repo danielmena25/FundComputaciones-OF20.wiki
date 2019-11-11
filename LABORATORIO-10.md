@@ -30,10 +30,15 @@ cantLib,i(o-n) tipo,(1,2,3) nomb,x(30)
 //Entrada de Datos
 
 <<"Ingrese su nombre"
+
 >>nomb
+
 <<"Ingrese el tipo de cliente" 
+
 >>tipo
+
 <<"Ingrese la cantidad de libros"
+
 >>cantLib
 
 
