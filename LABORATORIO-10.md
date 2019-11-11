@@ -95,5 +95,7 @@ FinSi
 
 Fin
 
+![Practica 8](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/Practica%208.PNG)
+
 
 
