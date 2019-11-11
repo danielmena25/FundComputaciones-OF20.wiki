@@ -40,8 +40,12 @@ cantLib,i(o-n) tipo,(1,2,3) nomb,x(30)
 <<"Ingrese la cantidad de libros"
 
 >>cantLib
+
 ![Prueba de Escritorio](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/Prueba%20escritorio.PNG)
 # 24. Analice,desarrolle la miniespecificación y realice una prueba de escritorio para el siguiente ejercicio
 # El director de una escuela está organizando un viaje de estudios, y requiere determinar cuánto debe cobrar a cada alumno y cuánto debe pagar a la compañía de viajes por el servicio. La forma de cobrar es la siguiente si son 100 alumnos o más, el costo por cada alumno es de $65; de 50 a 99 alumnos, el costo es de $70, de 30 a 49, de $95, y si son menos de 30, el costo de la renta del autobús es de $4000, sin importar el número de alumnos
+
+Salida: Presentar el pago a la compañía de autobuses y lo que debe pagar cada alumno por el viaje
+
 
 
