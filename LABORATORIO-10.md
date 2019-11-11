@@ -86,6 +86,14 @@ FinSi
 Si(num>0) entonces
 
  <<“El número”, +num, “es positivo”
+
 Sino
+
+ <<“El número”, +num, “es negativo ”
+
+FinSi 
+
+Fin
+
 
 
