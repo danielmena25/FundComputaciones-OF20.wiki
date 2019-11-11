@@ -47,5 +47,45 @@ cantLib,i(o-n) tipo,(1,2,3) nomb,x(30)
 
 Salida: Presentar el pago a la compañía de autobuses y lo que debe pagar cada alumno por el viaje
 
+![Practica 7](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/Practica%207.PNG){
+# 25.Analice,desarrolle la miniespecificación y realice una prueba de escritorio para el siguiente ejercicio
+
+Dado un número que se ingresa por teclado se debe verificar si el número es: (a) par o impar, (b) positivo o negativo
+
+Datos de entrada: -5 Salida: El número -5 es impar El número -5 es negativo
+
+Inicio
+
+//Declaración de variables
+
+num(i(0-n))
+
+//Inicialización de variables
+
+num<-0
+
+//Entrada de datos
+
+<<“Escribir el número”
+
+>>num
+
+//Proceso
+
+Si(num%2==0) entonces
+
+ <<“El número”, +num, “es par”
+
+Sino
+
+ <<“El número”, +num, “es impar”
+
+FinSi 
+
+
+Si(num>0) entonces
+
+ <<“El número”, +num, “es positivo”
+Sino
 
 
