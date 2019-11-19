@@ -158,6 +158,7 @@ FinDepende_De
 Fin
 
 # Prueba de Escritorio
+![PRUEBA DE ESCRITORIO 2](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%202.PNG)
 
 
 
