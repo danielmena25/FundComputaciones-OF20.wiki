@@ -103,4 +103,61 @@ Fin
 # Paquete B. Si recibe menos de 0,000 pero más (o igual) de 0,000, se comprará una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones.
 # Paquete C. Si recibe menos de 0,000 pero más (o igual) de 0,000, se comprará dos pares de zapatos, tres camisas y tres pantalones.
 # Paquete D. Si recibe menos de 0,000, se tendrá que conformar con un par de zapatos, dos camisas y dos pantalones.
+Inicio
+
+//Declaración de variables
+
+paqueteA, paqueteB, paqueteC, paqueteD, i[0-n]
+
+//Inicializacion de variables
+
+paqueteA<-0
+
+paqueteB<-0
+
+paqueteC<-0
+
+paqueteD<-0
+
+//Entrada de datos
+
+<<"Ingrese la cantidad de dinero que recibirá en Diciembre"
+
+>>d
+
+//Proceso
+
+Depende_De (d) hacer
+
+Opcion1
+
+paqueteA<-(d>=50000)
+
+<<” Podrá adquirir el paquete A que consta de una televisión, un modular, tres pares de zapatos, cinco camisas y cinco pantalones.”
+
+Opcion2
+
+paqueteB<-((d>=20000)&(d<50000))
+
+<<” Podrá adquirir el paquete B que consta de una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones.”
+
+Opcion3
+
+paqueteC<-((d>=10000)&(d<20000))
+
+<< "Podrá adquirir el paquete C que consta de dos pares de zapatos, tres camisas y tres pantalones."
+
+Opcion4
+
+paqueteD<-(d<10000)
+
+<<” Podrá adquirir el paquete D que consta de un par de zapatos, dos camisas y dos pantalones."
+
+FinDepende_De
+
+Fin
+
+# Prueba de Escritorio
+
+
 
