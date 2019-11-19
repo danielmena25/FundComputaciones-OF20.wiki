@@ -95,5 +95,5 @@ FinDepende_De
 Fin
 
 # Prueba de Escritorio
-![https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO.PNG](PRUEBA DE ESCRITORIO)
+![PRUEBA DE ESCRITORIO](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO.PNG)
 
