@@ -97,3 +97,10 @@ Fin
 # Prueba de Escritorio
 ![PRUEBA DE ESCRITORIO](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO.PNG)
 
+# Ejercicio 2:
+# Realice una miniespecificación que permitan determinar qué paquete se puede comprar una persona con el dinero que recibirá en diciembre, considerando lo siguiente:
+# Paquete A. Si recibe 0,000 o más se comprará una televisión, un modular, tres pares de zapatos, cinco camisas y cinco pantalones.
+# Paquete B. Si recibe menos de 0,000 pero más (o igual) de 0,000, se comprará una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones.
+# Paquete C. Si recibe menos de 0,000 pero más (o igual) de 0,000, se comprará dos pares de zapatos, tres camisas y tres pantalones.
+# Paquete D. Si recibe menos de 0,000, se tendrá que conformar con un par de zapatos, dos camisas y dos pantalones.
+
