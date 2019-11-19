@@ -89,7 +89,10 @@ Dia7<-Domingo
 <<”El día que eligió es: “, +dia7
 
 Fin
+
 FinDepende_De
 
 Fin
+
+# Prueba de Escritorio
 
