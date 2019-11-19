@@ -68,3 +68,28 @@ Dia<-Jueves
 
 Fin
 
+Dia5<- Viernes
+
+<<”El día que eligió es: “, +dia5
+
+Fin 
+
+Opcion 6
+
+Dia6<-Sabado
+
+<<”El día que eligió es: “, +dia6
+
+Fin
+
+Opcion 7
+
+Dia7<-Domingo
+
+<<”El día que eligió es: “, +dia7
+
+Fin
+FinDepende_De
+
+Fin
+
