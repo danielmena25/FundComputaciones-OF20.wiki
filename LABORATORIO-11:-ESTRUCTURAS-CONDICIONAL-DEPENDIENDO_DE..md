@@ -10,3 +10,61 @@ dia1,dia2,dia3,dia4,dia5,dia6,dia7,x[(A-Z),(a-z)]
 
 //Inicializacion de variables
 
+dia<-0, dia1<-0, dia2<-0 ,dia3<-0, dia4<-0, dia5<-0, dia6<-0, dia7<-0
+
+//Entrada de datos
+
+<<”Dias de la semana”
+
+<<”1: Lunes”
+
+<<”2: Martes”
+
+<<”3: Miércoles”
+
+<<”4: Jueves”
+
+<<”5: Viernes”
+
+<<”6: Sábado”
+
+<<”7: Domingo”
+
+<<”Ingrese la opción del día que decé”
+
+>> dia
+
+Dependiendo_De (dia) haga
+
+Opción 1
+
+dia1<- Lunes
+
+<<”El día que eligió es: “, +dia1
+
+Fin
+
+Opcion 2
+
+Dia2<-Martes
+
+<<”El día que eligió es: “, +dia2
+
+Fin 
+
+Opcion 3
+
+Dia3<-Miércoles
+
+<<”El día que eligió es: “, +dia3
+
+Fin 
+
+Opcion4
+
+Dia<-Jueves 
+
+<<”El día que eligió es: “, +dia4
+
+Fin
+
