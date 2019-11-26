@@ -14,6 +14,7 @@ numero<-0
 
 Mientras (num>=limite) hacer
 
+
 Si (num%2==0) entonces
 
   		Par< - numero
