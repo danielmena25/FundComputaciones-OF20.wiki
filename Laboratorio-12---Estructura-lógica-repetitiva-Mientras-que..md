@@ -321,13 +321,15 @@ alumnos nota aprobado reprobado salida
 
 5 6 1
 
-4		            2	
+4		             2	
 
-8	     1		
+8	      1		
 
-7	     2	
+7	      2	
 
-5		            3	                 Aprobados: 2
+5		             3	                 
+
+Aprobados: 2
 
 Reprobados: 3
 
