@@ -73,4 +73,124 @@ num num salida
 38+2	40
 
 40+2	42
+# Diseñe una miniespecificación que dé como salida número en orden invertido del 25 al 0. Presentar cada número
+nicio
+
+limite, num, i(0-n)
+
+Limite<-100
+
+num<-0
+
+<<” Ingrese el número”
+
+>>num
+
+Mientras (num>=limite) Hacer
+
+Num<-num-1
+
+Fin mientras
+
+<<num
+
+Fin
+
+num limite salida
+
+20......0.......20
+
+# Prueba de Escritorio 
+	19
+
+	18
+
+	17
+
+	16
+
+	15
+
+	14
+
+	13
+
+	12
+
+	11
+
+	10
+
+	9
+
+	8
+
+	7
+
+	6
+
+	5
+
+	4
+
+	3
+
+	2
+
+	1
+
+	0
+# Diseñe una miniespecificación para Encontrar el número mayor de N números que ingrese el usuario.
+Inicio
+
+Contador=0
+
+num=0
+
+mayor =0
+
+total=0
+
+<<” digite total de números”
+
+>>tot
+
+Mientras (contador<total) Hacer
+
+  <<” digite un número”
+
+   >>num 
+
+Si (num>máximo) entonces
+
+      máximo= num
+
+Fin si
+
+Fin mientras
+
+Hasta (contador<total)
+
+<<” El número mayor es:”, +máximo
+
+fin
+
+Total, de números num Mayor salida
+
+4 8 8
+
+# Prueba de Escritorio
+6		
+
+4		
+
+3		                El número mayor es:8
+
+# Diseñe una miniespecificación para resolver lo siguiente: Un vendedor ha realizado N ventas y desea saber cuántas fueron
+
+por 10,000 o menos, cuántas fueron por más de 10,000 pero por menos de 20,000, y cuánto fue el monto de las ventas de cada
+
+una y el monto global. Realice un algoritmo para determinar los totales.
+
+
 
