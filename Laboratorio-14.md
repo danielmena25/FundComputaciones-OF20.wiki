@@ -18,3 +18,6 @@ Para(i = 3, 1,−1)Haga
 
 Fin Para
 
+Fin proc
+
+
