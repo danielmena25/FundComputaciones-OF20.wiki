@@ -28,4 +28,23 @@ Para( i<-1, i<=20, i++)
 Para( icuenta<-1, i<=20, i<-i+2)
 # C) Al usar un contador j que tiene un valor inicial de 1, un valor final de 100 y un incremento de 5.
 Para( j<-1, i<=100, i<-i+5)
+# D) Al usar un contador icuenta que tiene valor inicial de 20, un valor final de 1 y un incremento de -1.
+Para( icuenta<-20, i<=1, i<-i-1)
+# E) Al usar un contador icuenta que tiene valor inicial de 20, un valor final de 1 y un incremento de -2.
+Para( icuenta<-20, i<=1, i<-i-2)
+# F) Al usar un contador cuenta que tiene valor inicial de 1.0, un valor final de 16.2 y un incremento de 0.2.
+Para( cuenta<-1.0, i<=16.2, i<-0.2)
+# G) Al usar un contador xcnt que tiene valor inicial de 20.0, un valor final de 10.0 y un incremento de -
+Para( xcnt<-20.0, i<=10.0, i<-i-)
+# 25. Determine el valor de la variable total despu´esqueseejecutacadaunodelos siguientes ciclos.
+A) 
+proc
+Entero: total, i
+ total ← 0
+    Para(i = 1, 10, 1)Haga 
+      total ← total + 1
+    Fin Para
+Fin proc
+
+
 
