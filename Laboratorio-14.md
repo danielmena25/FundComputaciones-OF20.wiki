@@ -42,13 +42,13 @@ proc
 
 Entero: total, i
  
-   total ← 0
+total ← 0
     
     Para(i = 1, 10, 1)Haga 
       
-     total ← total + 1
+      total ← total + 1
    
-     Fin Para
+    Fin Para
 
 Fin proc
 
