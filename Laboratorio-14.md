@@ -55,12 +55,17 @@ Fin proc
 # A) Proc
 
  Entero: total, i
+ 
  total ← 0
-    Para(i = 1, 10, 1)Haga 
+    
+   Para(i = 1, 10, 1)Haga 
+      
       total ← total + 1
+    
     Fin Para
 
 Fin proc
+
 
 
 
