@@ -65,6 +65,86 @@ Fin proc
     Fin Para
 
 Fin proc
+![PRUEBA DE ESCRITORIO](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%20EJERCICIO%2025.PNG)
+# B) Proc
+
+Entero: total, cuenta
+
+ total ← 1
+
+  Para(cuenta = 1, 10, 1)Haga 
+
+    total ← total ∗ 2
+
+  Fin Para
+
+Fin proc
+![EJERCICIO B](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%20EJERCICIO%2025%20B.PNG)
+# C) Proc
+
+  Entero: total, i
+
+  total ← 0
+
+    Para(i = 10, 15, 1)Haga 
+
+      total ← total + i
+
+    Fin Para
+
+ Fin proc
+![EJERCICIO C](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%20EJERCICIO%2025%20C.PNG)
+# D) Proc
+
+  Entero: total, i
+
+  total ← 50
+
+    Para(i = 1, 10, 1)Haga 
+
+       total ← total − 1
+
+    Fin Para
+
+Fin proc
+![EJERCICIO D](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%20EJERCICIO%2025%20D.PNG)
+# E) Proc
+
+  Entero: total, icnt
+
+  total ← 1
+
+    Para(icnt = 1, 8, 1)Haga 
+
+      total ← total ∗ icnt
+
+    Fin Para
+
+ Fin proc
+![EJERCICIO E](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%20EJERCICIO%2025%20E.PNG)
+# F) Proc
+
+   Entero: total, j
+
+   total ← 1.0
+
+     Para(j = 1, 5, 1)Haga 
+
+      total ← total/2.0
+
+     Fin Para
+
+ Fin proc
+![EJERCICIO F](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%20EJERCICIO%2025%20F.PNG)
+
+
+
+
+
+
+
+
+
 
 
 
