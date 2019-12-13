@@ -51,6 +51,17 @@ total ← 0
     Fin Para
 
 Fin proc
+# 25. Determine el valor de la variable total después que se ejecuta cada uno de los siguientes ciclos
+# A) Proc
+
+ Entero: total, i
+ total ← 0
+    Para(i = 1, 10, 1)Haga 
+      total ← total + 1
+    Fin Para
+
+Fin proc
+
 
 
 
