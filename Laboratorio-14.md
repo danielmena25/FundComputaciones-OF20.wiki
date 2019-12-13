@@ -39,11 +39,17 @@ Para( xcnt<-20.0, i<=10.0, i<-i-)
 # 25. Determine el valor de la variable total despu´esqueseejecutacadaunodelos siguientes ciclos.
 A) 
 proc
+
 Entero: total, i
- total ← 0
+ 
+   total ← 0
+    
     Para(i = 1, 10, 1)Haga 
-      total ← total + 1
-    Fin Para
+      
+     total ← total + 1
+   
+     Fin Para
+
 Fin proc
 
 
