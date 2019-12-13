@@ -136,6 +136,59 @@ Fin proc
 
  Fin proc
 ![EJERCICIO F](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%20EJERCICIO%2025%20F.PNG)
+# 27. Escriba un algoritmo que calcule y visualice el más grande, el más pequeño y la media de N números. El valor de N se solicitaría al principio del algoritmo y los números serán introducidos por el usuario.
+
+Entrada: 1 2 3 2 3 5
+
+Salida: Media: 2.66, Mayor: 5, Menor: 1
+
+//Declaración de variables
+
+n, mayor,menor,media numero,i[0-n]
+
+//Inicialización de variables
+
+n<- 0; mayor<- 0, numero <-0, media<-0, mayor<-0, menor<-0, media<-0
+
+//Ingreso de Datos
+
+<<”Ingrese el límite de los números: ”
+
+>>n
+
+Para(i<-0; i<n; i++)hacer
+
+<<”Ingrese el número: “
+
+>>num
+
+Suma = suma + num
+
+Si(i == 0) entonces
+
+	may<-num
+
+	men<-num
+
+	Sino
+
+		Si(num>may)entonces
+
+			may<-num
+
+			Sino
+
+				Si(men<-num) entonces
+
+					men<-num
+
+				Fin_Si
+
+		Fin_Si
+
+
+
+
 
 
 
