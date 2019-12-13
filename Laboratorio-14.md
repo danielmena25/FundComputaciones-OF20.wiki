@@ -20,4 +20,6 @@ Fin Para
 
 Fin proc
 
+![PRUEBA DE ESCRITORIO](https://raw.githubusercontent.com/danielmena25/FundComputaciones-OF20/master/PRUEBA%20DE%20ESCRITORIO%20EJERCICIO%2022.PNG)
+
 
