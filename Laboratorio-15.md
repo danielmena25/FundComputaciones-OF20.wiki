@@ -8,6 +8,45 @@ Salida: El vector invertido es [2, 7, 3, 6, 2, 4].
 Entrada: A =[4.4, 2.2, 4.6, 3.1, 5.0, 2.1]. 
 
 Salida: 3 notas que superan la media; 3 notas están por debajo de esta.
+
+Inicio noSuperaMed, superaMed, n ,i,i[0-n]
+
+suma, med, d[0-n]
+
+not[n], d[0-n]
+
+<<”¿Cuántos números quiere ingresar?”
+
+>>n
+
+Para(i<-0 ; i<n ; i++) hacer
+
+	<<”Ingrese la nota”,  +i
+
+	>>not
+
+	Suma <- suma + not[i]
+
+Fin_Para
+
+Med <- suma / n
+
+superaMed
+
+   Para(i<-0 ; i<n ; i++) hacer
+
+          Si(not[i] > med) entonces
+
+             superaMed<- not[i]
+
+                  Sino
+
+	             noSuperaMed<- not[i]
+Fin_Si
+
+<<”No superan la media: “, +noSuperanMed, “notas. Si superan la media: “, +superanMed, “notas. ”
+
+Fin
 # 6. Dado un array unidimensional y un número, muestre los elementos que son mayores que este numero.
 
 Entrada: A =[4, 2, 6, 3, 7, 2], x =4.
