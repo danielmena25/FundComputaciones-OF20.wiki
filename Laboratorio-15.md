@@ -44,7 +44,7 @@ superaMed
 	             noSuperaMed<- not[i]
 Fin_Si
 
-<<”No superan la media: “, +noSuperanMed, “notas. Si superan la media: “, +superanMed, “notas. ”
+<<”No supera la media: “, +noSuperanMed, “notas. Si supera la media: “, +superanMed, “notas. ”
 
 Fin
 # 6. Dado un array unidimensional y un número, muestre los elementos que son mayores que este numero.
@@ -52,8 +52,62 @@ Fin
 Entrada: A =[4, 2, 6, 3, 7, 2], x =4.
 
 Salida: Los elementos mayores que 4 son 6,7.
+
+Inicio
+
+n, i, numero,i[0-n]
+
+
+vect[n],i[0-n]
+<<”¿Cuántos números quiere ingresar?”
+
+>>n
+
+Para(i<-0 ; i<n ; i++) hacer
+
+	<<”Ingrese el numero:  ”,  +i
+
+	>>numero
+
+Fin_Para
+
+<<”Ingrese el numero a comprobar:  ”
+
+>>numero
+
+Para(i<-0 ; i<n ; i++) hacer
 # 7. Muestre el mínimo elemento de un array dado.
 
 Entrada: A =[4, 2, 6, 3, 7, 2].
 
 Salida: El elemento mínimo es 2.
+
+Inicio
+
+n, i, numero,i[0-n]
+
+mini,i[0-n]
+
+vect[n],i[0-n]
+<<”¿Cuántos números quiere ingresar?”
+
+>>n
+
+Para(i<-0 ; i<n ; i++) hacer
+
+	<<”Ingrese el numero: ”,  +i
+
+	>>numero
+
+Fin_Para
+
+Para(i<-0 ; i<n ; i++) hacer
+
+	Si(vect[i]< mini) entonces
+
+	mini<- vect[i]
+
+Fin_Para
+
+<<”El valor minimo del vector es : “, +mini 
+Fin
