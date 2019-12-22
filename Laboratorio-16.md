@@ -23,16 +23,23 @@ Entrada:
 
 2 3 4 −1
 
-Salida: La suma de los Números Positivos es 54.
+Salida: 
+
+La suma de los Números Positivos es 54.
 
 La suma de los Números Negativos es −4.
 # 15. Una matriz m × m es simetrica si sus elementos satisfacen aij= aji a un algoritmo que determine si una matriz es o no simetrica.
 
 Entrada:
+
 1 2 3 4
+
 2 1 2 3
+
 3 2 1 2
+
 4 3 2 1
 
-Salida: 
+Salida:
+
 La matriz SI es simetrica.
