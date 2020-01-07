@@ -37,16 +37,17 @@ A[i]<- A[j]
 j <- j-1
 
  Fin_Para
+
 Fin
 # 2. Dado una serie de notas de alumnos, almacenelas en un vector, calcule la media y determine cuantos alumnos superan la media y cuantos están por debajo de esta.
 
-Entrada: A =[4.4, 2.2, 4.6, 3.1, 5.0, 2.1]. 
+# Entrada: A =[4.4, 2.2, 4.6, 3.1, 5.0, 2.1]. 
 
-Salida: 3 notas que superan la media; 3 notas están por debajo de esta.
+# Salida: 3 notas que superan la media; 3 notas están por debajo de esta.
 
 Inicio noSuperaMed, superaMed, n ,i,i[0-n]
 
-suma, med, d[0-n]
+sum, med, d[0-n]
 
 not[n], d[0-n]
 
@@ -60,11 +61,11 @@ Para(i<-0 ; i<n ; i++) hacer
 
 	>>not
 
-	Suma <- suma + not[i]
+	Sum <- sum + not[i]
 
 Fin_Para
 
-Med <- suma / n
+Med <- sum / n
 
 superaMed
 
@@ -84,38 +85,43 @@ Fin_Si
 Fin
 # 6. Dado un array unidimensional y un número, muestre los elementos que son mayores que este numero.
 
-Entrada: A =[4, 2, 6, 3, 7, 2], x =4.
+# Entrada: A =[4, 2, 6, 3, 7, 2], x =4.
 
-Salida: Los elementos mayores que 4 son 6,7.
+# Salida: Los elementos mayores que 4 son 6,7.
 
 Inicio
 
-n, i, numero,i[0-n]
+i,n,numero,i[0-n]
 
+i<-0, numero<-0
 
-vect[n],i[0-n]
-<<”¿Cuántos números quiere ingresar?”
+    <<”Ingrese el límite del arreglo”
 
->>n
+    >>n
 
-Para(i<-0 ; i<n ; i++) hacer
+     A[n],i[0-n]
 
-	<<”Ingrese el numero:  ”,  +i
+      <<”Ingrese el numero a verificar”
 
-	>>numero
+     >>numero
 
-Fin_Para
+        Para(i<-0;i<n;i++)hacer
 
-<<”Ingrese el numero a comprobar:  ”
+           Si (A[i]>numero) entonces
 
->>numero
+	       <<”El nemero mayor es: “.+A[i]
 
-Para(i<-0 ; i<n ; i++) hacer
+	        <<”Y esta en la posición “, i, “ posicion”
+
+            Fin_Si
+
+         Fin_Para
+Fin
 # 7. Muestre el mínimo elemento de un array dado.
 
-Entrada: A =[4, 2, 6, 3, 7, 2].
+# Entrada: A =[4, 2, 6, 3, 7, 2].
 
-Salida: El elemento mínimo es 2.
+# Salida: El elemento mínimo es 2.
 
 Inicio
 
@@ -124,7 +130,8 @@ n, i, numero,i[0-n]
 mini,i[0-n]
 
 vect[n],i[0-n]
-<<”¿Cuántos números quiere ingresar?”
+
+   <<”¿Cuántos números quiere ingresar?”
 
 >>n
 
@@ -138,12 +145,12 @@ Fin_Para
 
 Para(i<-0 ; i<n ; i++) hacer
 
-	Si(vect[i]< mini) entonces
+	Si(vect[i]< numero) entonces
 
-	mini<- vect[i]
+	<<"El numero mayor es: ", A[i]
 
+            <<"y esta en la", +i "posicion"-
 Fin_Para
 
-<<”El valor minimo del vector es : “, +mini
- 
+<<”El valor minimo del vector es : “, +mini 
 Fin
