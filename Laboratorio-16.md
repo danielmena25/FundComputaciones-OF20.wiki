@@ -10,7 +10,7 @@ Entrada:
 
 2 3 4 1
 
-Salida: La suma de los elementos de la diagonal principal es 4.
+# Salida: La suma de los elementos de la diagonal principal es 4.
 
 Inicio
 
