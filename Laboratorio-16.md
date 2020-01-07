@@ -61,18 +61,18 @@ Entrada:
 
 2 3 4 −1
 
-Salida: 
+# Salida: 
 
-La suma de los Números Positivos es 54.
+# La suma de los Números Positivos es 54.
 
-La suma de los Números Negativos es −4.
+# La suma de los Números Negativos es −4.
 
 Inicio
 
 Sumapositivos,sumanegativos,i,j,i[0-n]
 Sumapositivos<-0, sumanegativos<-0, i<-0, j<-0
 
-matr[n,n],i[0-n]
+matriz[n,n],i[0-n]
 
 Para(i<-0; i<n;i++)hacer
 
@@ -92,13 +92,13 @@ Para(i<-0; i<n; i++)  hacer
 
 	Para(j<-0;j<n;j++) hacer
 
-		Si(matr[i,j]>0)entonces
+		Si(matriz[i,j]>0)entonces
 
-			Sumapositivos<-sumapositivos + matr[i,j]
+			Sumapositivos<-sumapositivos + matriz[i,j]
 
 			Sino
 
-				Sumanegativos<- sumanegativos + matr[i,j]
+				Sumanegativos<- sumanegativos + matriz[i,j]
 
 		Fin_Si
 
@@ -122,9 +122,7 @@ Entrada:
 
 4 3 2 1
 
-Salida:
-
-La matriz SI es simetrica.
+# Salida: La matriz SI es simetrica.
 
 Inicio I,j,i,[0-n]
 
@@ -136,7 +134,7 @@ Para( i<-0 ; i<n ;i++) hacer
 
 	Para ( j<-0; j<n ; j++) hacer
 
-		<<”Ingrse el elemnto en la posición” +i  “j ”, +j
+		<<”Ingrese el elemento en la posición” +i  “j ”, +j
 
 		>>A[i,j]
 
