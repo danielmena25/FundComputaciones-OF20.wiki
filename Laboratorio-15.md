@@ -153,4 +153,5 @@ Para(i<-0 ; i<n ; i++) hacer
 Fin_Para
 
 <<”El valor minimo del vector es : “, +mini 
+
 Fin
