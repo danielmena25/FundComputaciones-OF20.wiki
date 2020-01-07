@@ -3,6 +3,41 @@
 Entrada: A =[4, 2, 6, 3, 7, 2].
 
 Salida: El vector invertido es [2, 7, 3, 6, 2, 4].
+
+Inicio
+
+ i,j,n,limite[0-n]
+
+i<-0, n<-0, limite<-0
+
+<<”Ingrese el límite del arreglo”
+
+>>limite
+
+A[n],i[0-n]
+
+J<-n-1
+
+Limite<-div(n/2)
+
+Para(i<-0; i<limite; i++) Hacer
+
+      <<”Ingrese el numero “, +i ”del arreglo”
+
+       >>A[i]	
+
+ Fin_Para
+
+ Para(i<-0;i<lim;i++)hacer
+
+auxiliar <- A[i]
+
+A[i]<- A[j]
+
+j <- j-1
+
+ Fin_Para
+Fin
 # 2. Dado una serie de notas de alumnos, almacenelas en un vector, calcule la media y determine cuantos alumnos superan la media y cuantos están por debajo de esta.
 
 Entrada: A =[4.4, 2.2, 4.6, 3.1, 5.0, 2.1]. 
